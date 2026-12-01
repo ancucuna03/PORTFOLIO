@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anna Miřátská — portfolio</title>
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="style.css?v=24">
+</head>
+<body>
+<div class="frame" aria-hidden="true"><i class="x tl"></i><i class="x tr"></i></div>
+
+<header class="nav" id="nav">
+  <div class="nav-bar">
+    <a class="nav-name" href="#" data-home>Anna Miřátská</a>
+    <button class="nav-cell" id="aboutBtn" aria-expanded="false" aria-controls="about">
+      <span class="nav-row"><span class="nav-val" data-i18n="about">O mně</span><span class="arr">↓</span></span>
+    </button>
+    <button class="nav-cell" id="contactBtn">
+      <span class="nav-row"><span class="nav-val" data-i18n="contact">Kontakt</span><span class="arr">↓</span></span>
+    </button>
+    <div class="nav-cell nav-lang">
+      <div class="lang" role="group" aria-label="Jazyk / Language"><button class="on" data-lang="cs">CZ</button><button data-lang="en">EN</button></div>
+    </div>
+  </div>
+  <div class="about" id="about" hidden><div class="about-sl">
+    <div class="about-in">
+      <div class="about-text">
+        <p class="about-lead">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+        <p class="about-body">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco.</p>
+      </div>
+      <figure class="about-photo"><img src="img/portret-2.jpg" alt="Anna Miřátská" width="1100" height="1585" decoding="async"></figure>
+      <div class="about-info">
+        <dl class="rows">
+          <div><dt data-i18n="location">Lokace</dt><dd data-i18n="locationV">Česká republika</dd></div>
+          <div><dt data-i18n="focus">Zaměření</dt><dd data-i18n="focusV">Vizuální identita, tisk, digitál</dd></div>
+          <div><dt data-i18n="toolsRow">Nástroje</dt><dd>Adobe, Figma</dd></div>
+        </dl>
+        <div class="about-links"><a href="#" data-noop>CV <span>↓</span></a><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram <span>↗</span></a></div>
+      </div>
+    </div>
+  </div></div>
+</header>
+
+<main id="home">
+  <section class="hero" aria-label="Výběr prací">
+    <div class="sheet-frame">
+      <i class="x tl"></i><i class="x tr"></i><i class="x bl"></i><i class="x br"></i>
+      <div class="meta meta-d">
+        <span class="w1" data-i18n="selected">Výběr prací</span><span class="heroIdx">01 / 07</span><span class="w2" id="heroName">GD1</span><span id="heroType">Web</span><span class="grow dim" data-i18n="browse">← → listovat</span>
+      </div>
+      <div class="meta meta-m"><span class="grow" data-i18n="selected">Výběr prací</span><span class="heroIdx">01 / 07</span></div>
+      <div class="ruler" aria-hidden="true"></div>
+      <div class="stage" id="stage" tabindex="0" aria-roledescription="karusel" aria-label="Desky s projekty">
+        <div class="rig" id="rig"></div>
+      </div>
+      <div class="hero-foot">
+        <div class="cap" aria-live="polite">
+          <h2 id="capTitle">Název projektu</h2>
+          <p class="tags" id="capTags"></p>
+        </div>
+        <div class="dots" id="dots" aria-hidden="true"></div>
+        <div class="ctrl">
+          <button class="sq" id="prev" data-i18n-aria="prevPlate" aria-label="Předchozí deska"><span class="ar-h">←</span><span class="ar-v">↑</span></button>
+          <button class="sq" id="next" data-i18n-aria="nextPlate" aria-label="Další deska"><span class="ar-h">→</span><span class="ar-v">↓</span></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="works" id="works" aria-labelledby="worksH">
+    <div class="works-head">
+      <h2 id="worksH" class="mono-h" data-i18n="all">Všechny projekty</h2>
+      <div class="dens" role="group">
+        <button id="densMinus" data-i18n-aria="fewer" aria-label="Méně sloupců">−</button>
+        <button id="densPlus" data-i18n-aria="more" aria-label="Více sloupců">+</button>
+      </div>
+    </div>
+    <div class="mosaic" id="mosaic" data-d="2"></div>
+  </section>
+
+  <section class="tools" id="tools" aria-labelledby="toolsH">
+    <div class="meta meta-d"><span class="w1" data-i18n="tools">Nástroje</span><span data-i18n="count">Počet</span><span>05</span><span class="w2" data-i18n="code">Kód</span><span>Export</span><span>A</span><span>PNG</span><span class="grow" data-i18n="play">Hrát</span></div>
+    <div class="meta meta-m"><span class="grow" data-i18n="tools">Nástroje</span><span data-i18n="play">Hrát</span></div>
+    <div class="tools-in">
+      <div class="tools-l">
+        <h2 id="toolsH" class="big tools-h" data-i18n="toolsH">Nástroje na hraní</h2>
+        <p class="tools-p">Lorem ipsum dolor sit amet, consectetur adipiscing elit sed do eiusmod.</p>
+        <ol class="tool-list" id="toolList"></ol>
+        <p class="mono-note only-m" data-i18n="toolsNote">Nástroje jsou nejpohodlnější na počítači</p>
+      </div>
+      <div class="tools-r">
+        <div class="win">
+          <iframe id="toolFrame" title="Nástroj" tabindex="-1"></iframe>
+          <button class="win-open" id="winOpen"><span data-i18n="playHint">Zkus si to →</span></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="kontakt" aria-labelledby="contactH">
+    <div class="meta meta-d"><span class="grow" data-i18n="contact">Kontakt</span></div>
+    <div class="meta meta-m"><span class="grow" data-i18n="contact">Kontakt</span></div>
+    <div class="contact-in">
+      <div>
+        <h2 id="contactH" class="big pink" data-i18n="contact">Kontakt</h2>
+        <a class="mail" href="mailto:miratska.anna@gmail.com">miratska.anna@gmail.com</a>
+      </div>
+      <div class="contact-r">
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation.</p>
+        <ul class="links">
+          <li><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram <span>↗</span></a></li>
+          <li><a href="#" data-noop>CV <span>↓</span></a></li>
+        </ul>
+      </div>
+    </div>
+    <footer class="meta foot"><span class="w1">© 2026 Anna Miřátská</span><span class="hide-m" data-i18n="graphic">Grafika</span><span class="hide-m">Web</span><span class="hide-m" data-i18n="tools">Nástroje</span><span class="grow"></span><button class="up" id="toTop" data-i18n="top">Nahoru ↑</button></footer>
+  </section>
+</main>
+
+<section class="detail" id="detail" hidden aria-label="Detail projektu">
+  <a class="backlink" href="#" data-home>← <span data-i18n="back">Zpět</span></a>
+  <div class="meta meta-d detail-meta" id="dMeta"></div>
+  <article class="sheet" id="dSheet">
+    <i class="x tl"></i><i class="x tr"></i>
+    <div class="meta meta-d light" id="dMeta2"></div>
+    <div class="sheet-in">
+      <div class="gal">
+        <div class="gal-main" id="galMain">
+          <img id="galImg" alt="">
+        </div>
+        <div class="gal-bar">
+          <button class="gal-btn" id="galPrev" aria-label="←">←</button>
+          <span class="gal-n" id="galN">Foto 1 / 6</span>
+          <button class="gal-btn" id="galNext" aria-label="→">→</button>
+        </div>
+      </div>
+      <div class="d-text">
+        <h1 id="dTitle">Lorem ipsum dolor</h1>
+        <p class="d-p">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip.</p>
+        <dl class="rows dotted">
+          <div><dt data-i18n="client">Klient</dt><dd>Lorem studio</dd></div>
+          <div><dt data-i18n="role">Role</dt><dd data-i18n="roleV">Art direction, grafika</dd></div>
+          <div><dt data-i18n="type">Typ</dt><dd id="dType">Web</dd></div>
+        </dl>
+        <p class="lbl" data-i18n="morePhotos">Další fotky projektu</p>
+        <div class="thumbs" id="thumbs"></div>
+        <p class="d-hint" data-i18n="hint">Klik na náhled nebo šipky přepíná fotky v hlavním okně.</p>
+        <a class="next-p" id="nextP" href="#"><span data-i18n="next">Další projekt</span> <span>→</span></a>
+      </div>
+    </div>
+  </article>
+</section>
+
+<div class="tool-over" id="toolOver" hidden>
+  <div class="tool-over-bar"><span id="toolOverName"></span><span class="tool-over-act"><button id="toolOverUp" class="up"><span data-i18n="upload">Nahrát vlastní fotku</span> ↑</button><button id="toolOverClose">← <span data-i18n="back">Zpět</span></button></span></div>
+  <iframe id="toolOverFrame" title="Nástroj"></iframe>
+</div>
+
+<script src="app.js?v=24"></script>
+</body>
+</html>
